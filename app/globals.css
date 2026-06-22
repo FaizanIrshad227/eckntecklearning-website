@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --font-space: "Space Grotesk", sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #080814;
+  color: #fff;
+  overflow-x: hidden;
+}
